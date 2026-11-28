@@ -1,0 +1,1336 @@
+Morph Island Audio Diagnostics
+Generated: 2026-11-28T03:05:06+03:00
+Windows: Windows 11 (10.0.26300), build 26300
+Edition: Windows 11 Pro
+Display version: 26H2
+OS architecture: AMD64
+Process architecture: AMD64
+Scans: 5; interval: 1.0 s
+
+Privacy: No audio samples, track titles, or playback content are collected.
+The report can contain process paths, PIDs, device names, and audio-session identifiers.
+
+=== Scan 1 — 2026-11-28T03:05:06+03:00 ===
+Render devices: 13 found
+
+[Device 1] Цифровой выход (High Definition Audio Device)
+  State: Not present
+  Default endpoint roles: No
+  Device ID: {0.0.0.00000000}.{2c1fbd2c-1d5a-48b4-a8a3-2c02ab5833ce}
+  Audio sessions: N/A (GetSessionEnumerator failed (0x88890004))
+  Device/API errors:
+    - IAudioSessionManager2.GetSessionEnumerator: HRESULT 0x88890004
+
+[Device 2] Наушники (High Definition Audio Device)
+  State: Not present
+  Default endpoint roles: No
+  Device ID: {0.0.0.00000000}.{6a962a27-a6fb-4ce9-b3c5-8c38b5d9894e}
+  Audio sessions: N/A (GetSessionEnumerator failed (0x88890004))
+  Device/API errors:
+    - IAudioSessionManager2.GetSessionEnumerator: HRESULT 0x88890004
+
+[Device 3] NVIDIA Output (NVIDIA High Definition Audio)
+  State: Not present
+  Default endpoint roles: No
+  Device ID: {0.0.0.00000000}.{6c2ffa38-7048-4c5f-ad23-e1ca7dd71ece}
+  Audio sessions: N/A (GetSessionEnumerator failed (0x88890004))
+  Device/API errors:
+    - IAudioSessionManager2.GetSessionEnumerator: HRESULT 0x88890004
+
+[Device 4] Динамики (Realtek(R) Audio)
+  State: Unplugged
+  Default endpoint roles: No
+  Device ID: {0.0.0.00000000}.{79862ca5-055c-480b-a1e0-c094aef6f9ae}
+  Audio sessions: 1 found
+  [Session 1]
+    Application: @%SystemRoot%\System32\AudioSrv.Dll,-202
+    Process: N/A (system session has no user process)
+    PID: 0
+    EXE path: N/A (system session has no user process)
+    AppUserModelID: N/A (system session has no user process)
+    State: Inactive
+    Volume: 100.0%
+    Mute: No
+    Session identifier: {0.0.0.00000000}.{79862ca5-055c-480b-a1e0-c094aef6f9ae}|#%b{A9EF3FD9-4240-455E-A4D5-F2B3301887B2}
+    Session instance ID: {0.0.0.00000000}.{79862ca5-055c-480b-a1e0-c094aef6f9ae}|#%b{A9EF3FD9-4240-455E-A4D5-F2B3301887B2}|3%b#
+    Output device: Динамики (Realtek(R) Audio)
+    Output device ID: {0.0.0.00000000}.{79862ca5-055c-480b-a1e0-c094aef6f9ae}
+    API errors: none
+
+[Device 5] Цифровой выход (High Definition Audio Device)
+  State: Not present
+  Default endpoint roles: No
+  Device ID: {0.0.0.00000000}.{7a0e63e0-3014-4784-bd69-fcbc092eae71}
+  Audio sessions: N/A (GetSessionEnumerator failed (0x88890004))
+  Device/API errors:
+    - IAudioSessionManager2.GetSessionEnumerator: HRESULT 0x88890004
+
+[Device 6] DEXP DF27H2 (NVIDIA High Definition Audio)
+  State: Active
+  Default endpoint roles: No
+  Device ID: {0.0.0.00000000}.{8d263ec9-d204-40ea-b90a-416ce7451580}
+  Audio sessions: 1 found
+  [Session 1]
+    Application: @%SystemRoot%\System32\AudioSrv.Dll,-202
+    Process: N/A (system session has no user process)
+    PID: 0
+    EXE path: N/A (system session has no user process)
+    AppUserModelID: N/A (system session has no user process)
+    State: Inactive
+    Volume: 100.0%
+    Mute: No
+    Session identifier: {0.0.0.00000000}.{8d263ec9-d204-40ea-b90a-416ce7451580}|#%b{A9EF3FD9-4240-455E-A4D5-F2B3301887B2}
+    Session instance ID: {0.0.0.00000000}.{8d263ec9-d204-40ea-b90a-416ce7451580}|#%b{A9EF3FD9-4240-455E-A4D5-F2B3301887B2}|3%b#
+    Output device: DEXP DF27H2 (NVIDIA High Definition Audio)
+    Output device ID: {0.0.0.00000000}.{8d263ec9-d204-40ea-b90a-416ce7451580}
+    API errors: none
+
+[Device 7] Динамики (2- USB Audio Device)
+  State: Active
+  Default endpoint roles: Communications
+  Device ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}
+  Audio sessions: 8 found
+  [Session 1]
+    Application: 
+    Process: wallpaper32.exe
+    PID: 3752
+    EXE path: E:\SteamLibrary\steamapps\common\wallpaper_engine\wallpaper32.exe
+    AppUserModelID: N/A (process token has no package AppUserModelID)
+    State: Inactive
+    Volume: 100.0%
+    Mute: No
+    Session identifier: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|#%b{F653D745-6504-4DA0-AF9A-9B8DBC3EC827}
+    Session instance ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|#%b{F653D745-6504-4DA0-AF9A-9B8DBC3EC827}|3%b#
+    Output device: Динамики (2- USB Audio Device)
+    Output device ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}
+    API errors: none
+  [Session 2]
+    Application: 
+    Process: nvcontainer.exe
+    PID: 8288
+    EXE path: C:\Program Files\NVIDIA Corporation\NvContainer\nvcontainer.exe
+    AppUserModelID: N/A (process token has no package AppUserModelID)
+    State: Active
+    Volume: 100.0%
+    Mute: No
+    Session identifier: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|\Device\HarddiskVolume3\Program Files\NVIDIA Corporation\NvContainer\nvcontainer.exe%b{00000000-0000-0000-0000-000000000000}
+    Session instance ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|\Device\HarddiskVolume3\Program Files\NVIDIA Corporation\NvContainer\nvcontainer.exe%b{00000000-0000-0000-0000-000000000000}|3%b8288
+    Output device: Динамики (2- USB Audio Device)
+    Output device ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}
+    API errors: none
+  [Session 3]
+    Application: 
+    Process: chrome.exe
+    PID: 22248
+    EXE path: C:\Program Files\Google\Chrome\Application\chrome.exe
+    AppUserModelID: N/A (process token has no package AppUserModelID)
+    State: Inactive
+    Volume: 2.0%
+    Mute: No
+    Session identifier: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|\Device\HarddiskVolume3\Program Files\Google\Chrome\Application\chrome.exe%b{00000000-0000-0000-0000-000000000000}
+    Session instance ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|\Device\HarddiskVolume3\Program Files\Google\Chrome\Application\chrome.exe%b{00000000-0000-0000-0000-000000000000}|3%b22248
+    Output device: Динамики (2- USB Audio Device)
+    Output device ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}
+    API errors: none
+  [Session 4]
+    Application: 
+    Process: steam.exe
+    PID: 8096
+    EXE path: C:\Program Files (x86)\Steam\steam.exe
+    AppUserModelID: N/A (process token has no package AppUserModelID)
+    State: Inactive
+    Volume: 100.0%
+    Mute: No
+    Session identifier: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|\Device\HarddiskVolume3\Program Files (x86)\Steam\steam.exe%b{00000000-0000-0000-0000-000000000000}
+    Session instance ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|\Device\HarddiskVolume3\Program Files (x86)\Steam\steam.exe%b{00000000-0000-0000-0000-000000000000}|3%b8096
+    Output device: Динамики (2- USB Audio Device)
+    Output device ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}
+    API errors: none
+  [Session 5]
+    Application: 
+    Process: Discord.exe
+    PID: 12796
+    EXE path: C:\Users\fores\AppData\Local\Discord\app-1.0.9270\Discord.exe
+    AppUserModelID: N/A (process token has no package AppUserModelID)
+    State: Active
+    Volume: 100.0%
+    Mute: No
+    Session identifier: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|\Device\HarddiskVolume3\Users\fores\AppData\Local\Discord\app-1.0.9270\Discord.exe%b{00000000-0000-0000-0000-000000000000}
+    Session instance ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|\Device\HarddiskVolume3\Users\fores\AppData\Local\Discord\app-1.0.9270\Discord.exe%b{00000000-0000-0000-0000-000000000000}|3%b12796
+    Output device: Динамики (2- USB Audio Device)
+    Output device ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}
+    API errors: none
+  [Session 6]
+    Application: 
+    Process: Яндекс Музыка.exe
+    PID: 10916
+    EXE path: C:\Users\fores\AppData\Local\Programs\YandexMusicMod\Яндекс Музыка.exe
+    AppUserModelID: N/A (process token has no package AppUserModelID)
+    State: Active
+    Volume: 25.0%
+    Mute: No
+    Session identifier: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|\Device\HarddiskVolume3\Users\fores\AppData\Local\Programs\YandexMusicMod\Яндекс Музыка.exe%b{00000000-0000-0000-0000-000000000000}
+    Session instance ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|\Device\HarddiskVolume3\Users\fores\AppData\Local\Programs\YandexMusicMod\Яндекс Музыка.exe%b{00000000-0000-0000-0000-000000000000}|3%b10916
+    Output device: Динамики (2- USB Audio Device)
+    Output device ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}
+    API errors: none
+  [Session 7]
+    Application: @%SystemRoot%\System32\AudioSrv.Dll,-202
+    Process: N/A (system session has no user process)
+    PID: 0
+    EXE path: N/A (system session has no user process)
+    AppUserModelID: N/A (system session has no user process)
+    State: Inactive
+    Volume: 100.0%
+    Mute: No
+    Session identifier: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|#%b{A9EF3FD9-4240-455E-A4D5-F2B3301887B2}
+    Session instance ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|#%b{A9EF3FD9-4240-455E-A4D5-F2B3301887B2}|3%b#
+    Output device: Динамики (2- USB Audio Device)
+    Output device ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}
+    API errors: none
+  [Session 8]
+    Application: 
+    Process: Morph Island (3).exe
+    PID: 16204
+    EXE path: C:\Users\fores\Downloads\Telegram Desktop\Morph Island (3).exe
+    AppUserModelID: N/A (process token has no package AppUserModelID)
+    State: Active
+    Volume: 100.0%
+    Mute: No
+    Session identifier: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|\Device\HarddiskVolume3\Users\fores\Downloads\Telegram Desktop\Morph Island (3).exe%b{00000000-0000-0000-0000-000000000000}
+    Session instance ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|\Device\HarddiskVolume3\Users\fores\Downloads\Telegram Desktop\Morph Island (3).exe%b{00000000-0000-0000-0000-000000000000}|3%b16204
+    Output device: Динамики (2- USB Audio Device)
+    Output device ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}
+    API errors: none
+
+[Device 8] Динамики (High Definition Audio Device)
+  State: Not present
+  Default endpoint roles: No
+  Device ID: {0.0.0.00000000}.{98a7e859-f0f1-42a1-90f8-fba8f48cdf74}
+  Audio sessions: N/A (GetSessionEnumerator failed (0x88890004))
+  Device/API errors:
+    - IAudioSessionManager2.GetSessionEnumerator: HRESULT 0x88890004
+
+[Device 9] Динамики (USB Audio Device)
+  State: Not present
+  Default endpoint roles: No
+  Device ID: {0.0.0.00000000}.{99ebf353-2c7d-4d5f-acab-35a3f1789fbe}
+  Audio sessions: 1 found
+  [Session 1]
+    Application: @%SystemRoot%\System32\AudioSrv.Dll,-202
+    Process: N/A (system session has no user process)
+    PID: 0
+    EXE path: N/A (system session has no user process)
+    AppUserModelID: N/A (system session has no user process)
+    State: Inactive
+    Volume: 100.0%
+    Mute: No
+    Session identifier: {0.0.0.00000000}.{99ebf353-2c7d-4d5f-acab-35a3f1789fbe}|#%b{A9EF3FD9-4240-455E-A4D5-F2B3301887B2}
+    Session instance ID: {0.0.0.00000000}.{99ebf353-2c7d-4d5f-acab-35a3f1789fbe}|#%b{A9EF3FD9-4240-455E-A4D5-F2B3301887B2}|3%b#
+    Output device: Динамики (USB Audio Device)
+    Output device ID: {0.0.0.00000000}.{99ebf353-2c7d-4d5f-acab-35a3f1789fbe}
+    API errors: none
+
+[Device 10] NVIDIA Output (NVIDIA High Definition Audio)
+  State: Not present
+  Default endpoint roles: No
+  Device ID: {0.0.0.00000000}.{d559b0ce-446f-4a9a-8cf6-353e80976378}
+  Audio sessions: N/A (GetSessionEnumerator failed (0x88890004))
+  Device/API errors:
+    - IAudioSessionManager2.GetSessionEnumerator: HRESULT 0x88890004
+
+[Device 11] Realtek HD Audio 2nd output (Realtek(R) Audio)
+  State: Unplugged
+  Default endpoint roles: No
+  Device ID: {0.0.0.00000000}.{e2a11604-9474-46f0-9d80-50b8ae615746}
+  Audio sessions: 1 found
+  [Session 1]
+    Application: @%SystemRoot%\System32\AudioSrv.Dll,-202
+    Process: N/A (system session has no user process)
+    PID: 0
+    EXE path: N/A (system session has no user process)
+    AppUserModelID: N/A (system session has no user process)
+    State: Inactive
+    Volume: 100.0%
+    Mute: No
+    Session identifier: {0.0.0.00000000}.{e2a11604-9474-46f0-9d80-50b8ae615746}|#%b{A9EF3FD9-4240-455E-A4D5-F2B3301887B2}
+    Session instance ID: {0.0.0.00000000}.{e2a11604-9474-46f0-9d80-50b8ae615746}|#%b{A9EF3FD9-4240-455E-A4D5-F2B3301887B2}|3%b#
+    Output device: Realtek HD Audio 2nd output (Realtek(R) Audio)
+    Output device ID: {0.0.0.00000000}.{e2a11604-9474-46f0-9d80-50b8ae615746}
+    API errors: none
+
+[Device 12] Цифровой выход (High Definition Audio Device)
+  State: Not present
+  Default endpoint roles: No
+  Device ID: {0.0.0.00000000}.{e80a867b-3c31-4e72-bd6e-0333c51e7a37}
+  Audio sessions: N/A (GetSessionEnumerator failed (0x88890004))
+  Device/API errors:
+    - IAudioSessionManager2.GetSessionEnumerator: HRESULT 0x88890004
+
+[Device 13] NVIDIA Output (NVIDIA High Definition Audio)
+  State: Not present
+  Default endpoint roles: No
+  Device ID: {0.0.0.00000000}.{e8fadda3-8d88-42ac-bcf6-cfb09a017ec5}
+  Audio sessions: N/A (GetSessionEnumerator failed (0x88890004))
+  Device/API errors:
+    - IAudioSessionManager2.GetSessionEnumerator: HRESULT 0x88890004
+
+=== Scan 2 — 2026-11-28T03:05:07+03:00 ===
+Render devices: 13 found
+
+[Device 1] Цифровой выход (High Definition Audio Device)
+  State: Not present
+  Default endpoint roles: No
+  Device ID: {0.0.0.00000000}.{2c1fbd2c-1d5a-48b4-a8a3-2c02ab5833ce}
+  Audio sessions: N/A (GetSessionEnumerator failed (0x88890004))
+  Device/API errors:
+    - IAudioSessionManager2.GetSessionEnumerator: HRESULT 0x88890004
+
+[Device 2] Наушники (High Definition Audio Device)
+  State: Not present
+  Default endpoint roles: No
+  Device ID: {0.0.0.00000000}.{6a962a27-a6fb-4ce9-b3c5-8c38b5d9894e}
+  Audio sessions: N/A (GetSessionEnumerator failed (0x88890004))
+  Device/API errors:
+    - IAudioSessionManager2.GetSessionEnumerator: HRESULT 0x88890004
+
+[Device 3] NVIDIA Output (NVIDIA High Definition Audio)
+  State: Not present
+  Default endpoint roles: No
+  Device ID: {0.0.0.00000000}.{6c2ffa38-7048-4c5f-ad23-e1ca7dd71ece}
+  Audio sessions: N/A (GetSessionEnumerator failed (0x88890004))
+  Device/API errors:
+    - IAudioSessionManager2.GetSessionEnumerator: HRESULT 0x88890004
+
+[Device 4] Динамики (Realtek(R) Audio)
+  State: Unplugged
+  Default endpoint roles: No
+  Device ID: {0.0.0.00000000}.{79862ca5-055c-480b-a1e0-c094aef6f9ae}
+  Audio sessions: 1 found
+  [Session 1]
+    Application: @%SystemRoot%\System32\AudioSrv.Dll,-202
+    Process: N/A (system session has no user process)
+    PID: 0
+    EXE path: N/A (system session has no user process)
+    AppUserModelID: N/A (system session has no user process)
+    State: Inactive
+    Volume: 100.0%
+    Mute: No
+    Session identifier: {0.0.0.00000000}.{79862ca5-055c-480b-a1e0-c094aef6f9ae}|#%b{A9EF3FD9-4240-455E-A4D5-F2B3301887B2}
+    Session instance ID: {0.0.0.00000000}.{79862ca5-055c-480b-a1e0-c094aef6f9ae}|#%b{A9EF3FD9-4240-455E-A4D5-F2B3301887B2}|3%b#
+    Output device: Динамики (Realtek(R) Audio)
+    Output device ID: {0.0.0.00000000}.{79862ca5-055c-480b-a1e0-c094aef6f9ae}
+    API errors: none
+
+[Device 5] Цифровой выход (High Definition Audio Device)
+  State: Not present
+  Default endpoint roles: No
+  Device ID: {0.0.0.00000000}.{7a0e63e0-3014-4784-bd69-fcbc092eae71}
+  Audio sessions: N/A (GetSessionEnumerator failed (0x88890004))
+  Device/API errors:
+    - IAudioSessionManager2.GetSessionEnumerator: HRESULT 0x88890004
+
+[Device 6] DEXP DF27H2 (NVIDIA High Definition Audio)
+  State: Active
+  Default endpoint roles: No
+  Device ID: {0.0.0.00000000}.{8d263ec9-d204-40ea-b90a-416ce7451580}
+  Audio sessions: 1 found
+  [Session 1]
+    Application: @%SystemRoot%\System32\AudioSrv.Dll,-202
+    Process: N/A (system session has no user process)
+    PID: 0
+    EXE path: N/A (system session has no user process)
+    AppUserModelID: N/A (system session has no user process)
+    State: Inactive
+    Volume: 100.0%
+    Mute: No
+    Session identifier: {0.0.0.00000000}.{8d263ec9-d204-40ea-b90a-416ce7451580}|#%b{A9EF3FD9-4240-455E-A4D5-F2B3301887B2}
+    Session instance ID: {0.0.0.00000000}.{8d263ec9-d204-40ea-b90a-416ce7451580}|#%b{A9EF3FD9-4240-455E-A4D5-F2B3301887B2}|3%b#
+    Output device: DEXP DF27H2 (NVIDIA High Definition Audio)
+    Output device ID: {0.0.0.00000000}.{8d263ec9-d204-40ea-b90a-416ce7451580}
+    API errors: none
+
+[Device 7] Динамики (2- USB Audio Device)
+  State: Active
+  Default endpoint roles: Communications
+  Device ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}
+  Audio sessions: 8 found
+  [Session 1]
+    Application: 
+    Process: wallpaper32.exe
+    PID: 3752
+    EXE path: E:\SteamLibrary\steamapps\common\wallpaper_engine\wallpaper32.exe
+    AppUserModelID: N/A (process token has no package AppUserModelID)
+    State: Inactive
+    Volume: 100.0%
+    Mute: No
+    Session identifier: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|#%b{F653D745-6504-4DA0-AF9A-9B8DBC3EC827}
+    Session instance ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|#%b{F653D745-6504-4DA0-AF9A-9B8DBC3EC827}|3%b#
+    Output device: Динамики (2- USB Audio Device)
+    Output device ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}
+    API errors: none
+  [Session 2]
+    Application: 
+    Process: nvcontainer.exe
+    PID: 8288
+    EXE path: C:\Program Files\NVIDIA Corporation\NvContainer\nvcontainer.exe
+    AppUserModelID: N/A (process token has no package AppUserModelID)
+    State: Active
+    Volume: 100.0%
+    Mute: No
+    Session identifier: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|\Device\HarddiskVolume3\Program Files\NVIDIA Corporation\NvContainer\nvcontainer.exe%b{00000000-0000-0000-0000-000000000000}
+    Session instance ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|\Device\HarddiskVolume3\Program Files\NVIDIA Corporation\NvContainer\nvcontainer.exe%b{00000000-0000-0000-0000-000000000000}|3%b8288
+    Output device: Динамики (2- USB Audio Device)
+    Output device ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}
+    API errors: none
+  [Session 3]
+    Application: 
+    Process: chrome.exe
+    PID: 22248
+    EXE path: C:\Program Files\Google\Chrome\Application\chrome.exe
+    AppUserModelID: N/A (process token has no package AppUserModelID)
+    State: Inactive
+    Volume: 2.0%
+    Mute: No
+    Session identifier: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|\Device\HarddiskVolume3\Program Files\Google\Chrome\Application\chrome.exe%b{00000000-0000-0000-0000-000000000000}
+    Session instance ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|\Device\HarddiskVolume3\Program Files\Google\Chrome\Application\chrome.exe%b{00000000-0000-0000-0000-000000000000}|3%b22248
+    Output device: Динамики (2- USB Audio Device)
+    Output device ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}
+    API errors: none
+  [Session 4]
+    Application: 
+    Process: steam.exe
+    PID: 8096
+    EXE path: C:\Program Files (x86)\Steam\steam.exe
+    AppUserModelID: N/A (process token has no package AppUserModelID)
+    State: Inactive
+    Volume: 100.0%
+    Mute: No
+    Session identifier: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|\Device\HarddiskVolume3\Program Files (x86)\Steam\steam.exe%b{00000000-0000-0000-0000-000000000000}
+    Session instance ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|\Device\HarddiskVolume3\Program Files (x86)\Steam\steam.exe%b{00000000-0000-0000-0000-000000000000}|3%b8096
+    Output device: Динамики (2- USB Audio Device)
+    Output device ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}
+    API errors: none
+  [Session 5]
+    Application: 
+    Process: Discord.exe
+    PID: 12796
+    EXE path: C:\Users\fores\AppData\Local\Discord\app-1.0.9270\Discord.exe
+    AppUserModelID: N/A (process token has no package AppUserModelID)
+    State: Active
+    Volume: 100.0%
+    Mute: No
+    Session identifier: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|\Device\HarddiskVolume3\Users\fores\AppData\Local\Discord\app-1.0.9270\Discord.exe%b{00000000-0000-0000-0000-000000000000}
+    Session instance ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|\Device\HarddiskVolume3\Users\fores\AppData\Local\Discord\app-1.0.9270\Discord.exe%b{00000000-0000-0000-0000-000000000000}|3%b12796
+    Output device: Динамики (2- USB Audio Device)
+    Output device ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}
+    API errors: none
+  [Session 6]
+    Application: 
+    Process: Яндекс Музыка.exe
+    PID: 10916
+    EXE path: C:\Users\fores\AppData\Local\Programs\YandexMusicMod\Яндекс Музыка.exe
+    AppUserModelID: N/A (process token has no package AppUserModelID)
+    State: Active
+    Volume: 34.0%
+    Mute: No
+    Session identifier: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|\Device\HarddiskVolume3\Users\fores\AppData\Local\Programs\YandexMusicMod\Яндекс Музыка.exe%b{00000000-0000-0000-0000-000000000000}
+    Session instance ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|\Device\HarddiskVolume3\Users\fores\AppData\Local\Programs\YandexMusicMod\Яндекс Музыка.exe%b{00000000-0000-0000-0000-000000000000}|3%b10916
+    Output device: Динамики (2- USB Audio Device)
+    Output device ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}
+    API errors: none
+  [Session 7]
+    Application: @%SystemRoot%\System32\AudioSrv.Dll,-202
+    Process: N/A (system session has no user process)
+    PID: 0
+    EXE path: N/A (system session has no user process)
+    AppUserModelID: N/A (system session has no user process)
+    State: Inactive
+    Volume: 100.0%
+    Mute: No
+    Session identifier: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|#%b{A9EF3FD9-4240-455E-A4D5-F2B3301887B2}
+    Session instance ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|#%b{A9EF3FD9-4240-455E-A4D5-F2B3301887B2}|3%b#
+    Output device: Динамики (2- USB Audio Device)
+    Output device ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}
+    API errors: none
+  [Session 8]
+    Application: 
+    Process: Morph Island (3).exe
+    PID: 16204
+    EXE path: C:\Users\fores\Downloads\Telegram Desktop\Morph Island (3).exe
+    AppUserModelID: N/A (process token has no package AppUserModelID)
+    State: Active
+    Volume: 100.0%
+    Mute: No
+    Session identifier: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|\Device\HarddiskVolume3\Users\fores\Downloads\Telegram Desktop\Morph Island (3).exe%b{00000000-0000-0000-0000-000000000000}
+    Session instance ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|\Device\HarddiskVolume3\Users\fores\Downloads\Telegram Desktop\Morph Island (3).exe%b{00000000-0000-0000-0000-000000000000}|3%b16204
+    Output device: Динамики (2- USB Audio Device)
+    Output device ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}
+    API errors: none
+
+[Device 8] Динамики (High Definition Audio Device)
+  State: Not present
+  Default endpoint roles: No
+  Device ID: {0.0.0.00000000}.{98a7e859-f0f1-42a1-90f8-fba8f48cdf74}
+  Audio sessions: N/A (GetSessionEnumerator failed (0x88890004))
+  Device/API errors:
+    - IAudioSessionManager2.GetSessionEnumerator: HRESULT 0x88890004
+
+[Device 9] Динамики (USB Audio Device)
+  State: Not present
+  Default endpoint roles: No
+  Device ID: {0.0.0.00000000}.{99ebf353-2c7d-4d5f-acab-35a3f1789fbe}
+  Audio sessions: 1 found
+  [Session 1]
+    Application: @%SystemRoot%\System32\AudioSrv.Dll,-202
+    Process: N/A (system session has no user process)
+    PID: 0
+    EXE path: N/A (system session has no user process)
+    AppUserModelID: N/A (system session has no user process)
+    State: Inactive
+    Volume: 100.0%
+    Mute: No
+    Session identifier: {0.0.0.00000000}.{99ebf353-2c7d-4d5f-acab-35a3f1789fbe}|#%b{A9EF3FD9-4240-455E-A4D5-F2B3301887B2}
+    Session instance ID: {0.0.0.00000000}.{99ebf353-2c7d-4d5f-acab-35a3f1789fbe}|#%b{A9EF3FD9-4240-455E-A4D5-F2B3301887B2}|3%b#
+    Output device: Динамики (USB Audio Device)
+    Output device ID: {0.0.0.00000000}.{99ebf353-2c7d-4d5f-acab-35a3f1789fbe}
+    API errors: none
+
+[Device 10] NVIDIA Output (NVIDIA High Definition Audio)
+  State: Not present
+  Default endpoint roles: No
+  Device ID: {0.0.0.00000000}.{d559b0ce-446f-4a9a-8cf6-353e80976378}
+  Audio sessions: N/A (GetSessionEnumerator failed (0x88890004))
+  Device/API errors:
+    - IAudioSessionManager2.GetSessionEnumerator: HRESULT 0x88890004
+
+[Device 11] Realtek HD Audio 2nd output (Realtek(R) Audio)
+  State: Unplugged
+  Default endpoint roles: No
+  Device ID: {0.0.0.00000000}.{e2a11604-9474-46f0-9d80-50b8ae615746}
+  Audio sessions: 1 found
+  [Session 1]
+    Application: @%SystemRoot%\System32\AudioSrv.Dll,-202
+    Process: N/A (system session has no user process)
+    PID: 0
+    EXE path: N/A (system session has no user process)
+    AppUserModelID: N/A (system session has no user process)
+    State: Inactive
+    Volume: 100.0%
+    Mute: No
+    Session identifier: {0.0.0.00000000}.{e2a11604-9474-46f0-9d80-50b8ae615746}|#%b{A9EF3FD9-4240-455E-A4D5-F2B3301887B2}
+    Session instance ID: {0.0.0.00000000}.{e2a11604-9474-46f0-9d80-50b8ae615746}|#%b{A9EF3FD9-4240-455E-A4D5-F2B3301887B2}|3%b#
+    Output device: Realtek HD Audio 2nd output (Realtek(R) Audio)
+    Output device ID: {0.0.0.00000000}.{e2a11604-9474-46f0-9d80-50b8ae615746}
+    API errors: none
+
+[Device 12] Цифровой выход (High Definition Audio Device)
+  State: Not present
+  Default endpoint roles: No
+  Device ID: {0.0.0.00000000}.{e80a867b-3c31-4e72-bd6e-0333c51e7a37}
+  Audio sessions: N/A (GetSessionEnumerator failed (0x88890004))
+  Device/API errors:
+    - IAudioSessionManager2.GetSessionEnumerator: HRESULT 0x88890004
+
+[Device 13] NVIDIA Output (NVIDIA High Definition Audio)
+  State: Not present
+  Default endpoint roles: No
+  Device ID: {0.0.0.00000000}.{e8fadda3-8d88-42ac-bcf6-cfb09a017ec5}
+  Audio sessions: N/A (GetSessionEnumerator failed (0x88890004))
+  Device/API errors:
+    - IAudioSessionManager2.GetSessionEnumerator: HRESULT 0x88890004
+
+=== Scan 3 — 2026-11-28T03:05:08+03:00 ===
+Render devices: 13 found
+
+[Device 1] Цифровой выход (High Definition Audio Device)
+  State: Not present
+  Default endpoint roles: No
+  Device ID: {0.0.0.00000000}.{2c1fbd2c-1d5a-48b4-a8a3-2c02ab5833ce}
+  Audio sessions: N/A (GetSessionEnumerator failed (0x88890004))
+  Device/API errors:
+    - IAudioSessionManager2.GetSessionEnumerator: HRESULT 0x88890004
+
+[Device 2] Наушники (High Definition Audio Device)
+  State: Not present
+  Default endpoint roles: No
+  Device ID: {0.0.0.00000000}.{6a962a27-a6fb-4ce9-b3c5-8c38b5d9894e}
+  Audio sessions: N/A (GetSessionEnumerator failed (0x88890004))
+  Device/API errors:
+    - IAudioSessionManager2.GetSessionEnumerator: HRESULT 0x88890004
+
+[Device 3] NVIDIA Output (NVIDIA High Definition Audio)
+  State: Not present
+  Default endpoint roles: No
+  Device ID: {0.0.0.00000000}.{6c2ffa38-7048-4c5f-ad23-e1ca7dd71ece}
+  Audio sessions: N/A (GetSessionEnumerator failed (0x88890004))
+  Device/API errors:
+    - IAudioSessionManager2.GetSessionEnumerator: HRESULT 0x88890004
+
+[Device 4] Динамики (Realtek(R) Audio)
+  State: Unplugged
+  Default endpoint roles: No
+  Device ID: {0.0.0.00000000}.{79862ca5-055c-480b-a1e0-c094aef6f9ae}
+  Audio sessions: 1 found
+  [Session 1]
+    Application: @%SystemRoot%\System32\AudioSrv.Dll,-202
+    Process: N/A (system session has no user process)
+    PID: 0
+    EXE path: N/A (system session has no user process)
+    AppUserModelID: N/A (system session has no user process)
+    State: Inactive
+    Volume: 100.0%
+    Mute: No
+    Session identifier: {0.0.0.00000000}.{79862ca5-055c-480b-a1e0-c094aef6f9ae}|#%b{A9EF3FD9-4240-455E-A4D5-F2B3301887B2}
+    Session instance ID: {0.0.0.00000000}.{79862ca5-055c-480b-a1e0-c094aef6f9ae}|#%b{A9EF3FD9-4240-455E-A4D5-F2B3301887B2}|3%b#
+    Output device: Динамики (Realtek(R) Audio)
+    Output device ID: {0.0.0.00000000}.{79862ca5-055c-480b-a1e0-c094aef6f9ae}
+    API errors: none
+
+[Device 5] Цифровой выход (High Definition Audio Device)
+  State: Not present
+  Default endpoint roles: No
+  Device ID: {0.0.0.00000000}.{7a0e63e0-3014-4784-bd69-fcbc092eae71}
+  Audio sessions: N/A (GetSessionEnumerator failed (0x88890004))
+  Device/API errors:
+    - IAudioSessionManager2.GetSessionEnumerator: HRESULT 0x88890004
+
+[Device 6] DEXP DF27H2 (NVIDIA High Definition Audio)
+  State: Active
+  Default endpoint roles: No
+  Device ID: {0.0.0.00000000}.{8d263ec9-d204-40ea-b90a-416ce7451580}
+  Audio sessions: 1 found
+  [Session 1]
+    Application: @%SystemRoot%\System32\AudioSrv.Dll,-202
+    Process: N/A (system session has no user process)
+    PID: 0
+    EXE path: N/A (system session has no user process)
+    AppUserModelID: N/A (system session has no user process)
+    State: Inactive
+    Volume: 100.0%
+    Mute: No
+    Session identifier: {0.0.0.00000000}.{8d263ec9-d204-40ea-b90a-416ce7451580}|#%b{A9EF3FD9-4240-455E-A4D5-F2B3301887B2}
+    Session instance ID: {0.0.0.00000000}.{8d263ec9-d204-40ea-b90a-416ce7451580}|#%b{A9EF3FD9-4240-455E-A4D5-F2B3301887B2}|3%b#
+    Output device: DEXP DF27H2 (NVIDIA High Definition Audio)
+    Output device ID: {0.0.0.00000000}.{8d263ec9-d204-40ea-b90a-416ce7451580}
+    API errors: none
+
+[Device 7] Динамики (2- USB Audio Device)
+  State: Active
+  Default endpoint roles: Communications
+  Device ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}
+  Audio sessions: 8 found
+  [Session 1]
+    Application: 
+    Process: wallpaper32.exe
+    PID: 3752
+    EXE path: E:\SteamLibrary\steamapps\common\wallpaper_engine\wallpaper32.exe
+    AppUserModelID: N/A (process token has no package AppUserModelID)
+    State: Inactive
+    Volume: 100.0%
+    Mute: No
+    Session identifier: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|#%b{F653D745-6504-4DA0-AF9A-9B8DBC3EC827}
+    Session instance ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|#%b{F653D745-6504-4DA0-AF9A-9B8DBC3EC827}|3%b#
+    Output device: Динамики (2- USB Audio Device)
+    Output device ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}
+    API errors: none
+  [Session 2]
+    Application: 
+    Process: nvcontainer.exe
+    PID: 8288
+    EXE path: C:\Program Files\NVIDIA Corporation\NvContainer\nvcontainer.exe
+    AppUserModelID: N/A (process token has no package AppUserModelID)
+    State: Active
+    Volume: 100.0%
+    Mute: No
+    Session identifier: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|\Device\HarddiskVolume3\Program Files\NVIDIA Corporation\NvContainer\nvcontainer.exe%b{00000000-0000-0000-0000-000000000000}
+    Session instance ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|\Device\HarddiskVolume3\Program Files\NVIDIA Corporation\NvContainer\nvcontainer.exe%b{00000000-0000-0000-0000-000000000000}|3%b8288
+    Output device: Динамики (2- USB Audio Device)
+    Output device ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}
+    API errors: none
+  [Session 3]
+    Application: 
+    Process: chrome.exe
+    PID: 22248
+    EXE path: C:\Program Files\Google\Chrome\Application\chrome.exe
+    AppUserModelID: N/A (process token has no package AppUserModelID)
+    State: Inactive
+    Volume: 2.0%
+    Mute: No
+    Session identifier: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|\Device\HarddiskVolume3\Program Files\Google\Chrome\Application\chrome.exe%b{00000000-0000-0000-0000-000000000000}
+    Session instance ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|\Device\HarddiskVolume3\Program Files\Google\Chrome\Application\chrome.exe%b{00000000-0000-0000-0000-000000000000}|3%b22248
+    Output device: Динамики (2- USB Audio Device)
+    Output device ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}
+    API errors: none
+  [Session 4]
+    Application: 
+    Process: steam.exe
+    PID: 8096
+    EXE path: C:\Program Files (x86)\Steam\steam.exe
+    AppUserModelID: N/A (process token has no package AppUserModelID)
+    State: Inactive
+    Volume: 100.0%
+    Mute: No
+    Session identifier: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|\Device\HarddiskVolume3\Program Files (x86)\Steam\steam.exe%b{00000000-0000-0000-0000-000000000000}
+    Session instance ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|\Device\HarddiskVolume3\Program Files (x86)\Steam\steam.exe%b{00000000-0000-0000-0000-000000000000}|3%b8096
+    Output device: Динамики (2- USB Audio Device)
+    Output device ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}
+    API errors: none
+  [Session 5]
+    Application: 
+    Process: Discord.exe
+    PID: 12796
+    EXE path: C:\Users\fores\AppData\Local\Discord\app-1.0.9270\Discord.exe
+    AppUserModelID: N/A (process token has no package AppUserModelID)
+    State: Active
+    Volume: 100.0%
+    Mute: No
+    Session identifier: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|\Device\HarddiskVolume3\Users\fores\AppData\Local\Discord\app-1.0.9270\Discord.exe%b{00000000-0000-0000-0000-000000000000}
+    Session instance ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|\Device\HarddiskVolume3\Users\fores\AppData\Local\Discord\app-1.0.9270\Discord.exe%b{00000000-0000-0000-0000-000000000000}|3%b12796
+    Output device: Динамики (2- USB Audio Device)
+    Output device ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}
+    API errors: none
+  [Session 6]
+    Application: 
+    Process: Яндекс Музыка.exe
+    PID: 10916
+    EXE path: C:\Users\fores\AppData\Local\Programs\YandexMusicMod\Яндекс Музыка.exe
+    AppUserModelID: N/A (process token has no package AppUserModelID)
+    State: Active
+    Volume: 24.0%
+    Mute: No
+    Session identifier: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|\Device\HarddiskVolume3\Users\fores\AppData\Local\Programs\YandexMusicMod\Яндекс Музыка.exe%b{00000000-0000-0000-0000-000000000000}
+    Session instance ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|\Device\HarddiskVolume3\Users\fores\AppData\Local\Programs\YandexMusicMod\Яндекс Музыка.exe%b{00000000-0000-0000-0000-000000000000}|3%b10916
+    Output device: Динамики (2- USB Audio Device)
+    Output device ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}
+    API errors: none
+  [Session 7]
+    Application: @%SystemRoot%\System32\AudioSrv.Dll,-202
+    Process: N/A (system session has no user process)
+    PID: 0
+    EXE path: N/A (system session has no user process)
+    AppUserModelID: N/A (system session has no user process)
+    State: Inactive
+    Volume: 100.0%
+    Mute: No
+    Session identifier: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|#%b{A9EF3FD9-4240-455E-A4D5-F2B3301887B2}
+    Session instance ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|#%b{A9EF3FD9-4240-455E-A4D5-F2B3301887B2}|3%b#
+    Output device: Динамики (2- USB Audio Device)
+    Output device ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}
+    API errors: none
+  [Session 8]
+    Application: 
+    Process: Morph Island (3).exe
+    PID: 16204
+    EXE path: C:\Users\fores\Downloads\Telegram Desktop\Morph Island (3).exe
+    AppUserModelID: N/A (process token has no package AppUserModelID)
+    State: Active
+    Volume: 100.0%
+    Mute: No
+    Session identifier: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|\Device\HarddiskVolume3\Users\fores\Downloads\Telegram Desktop\Morph Island (3).exe%b{00000000-0000-0000-0000-000000000000}
+    Session instance ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|\Device\HarddiskVolume3\Users\fores\Downloads\Telegram Desktop\Morph Island (3).exe%b{00000000-0000-0000-0000-000000000000}|3%b16204
+    Output device: Динамики (2- USB Audio Device)
+    Output device ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}
+    API errors: none
+
+[Device 8] Динамики (High Definition Audio Device)
+  State: Not present
+  Default endpoint roles: No
+  Device ID: {0.0.0.00000000}.{98a7e859-f0f1-42a1-90f8-fba8f48cdf74}
+  Audio sessions: N/A (GetSessionEnumerator failed (0x88890004))
+  Device/API errors:
+    - IAudioSessionManager2.GetSessionEnumerator: HRESULT 0x88890004
+
+[Device 9] Динамики (USB Audio Device)
+  State: Not present
+  Default endpoint roles: No
+  Device ID: {0.0.0.00000000}.{99ebf353-2c7d-4d5f-acab-35a3f1789fbe}
+  Audio sessions: 1 found
+  [Session 1]
+    Application: @%SystemRoot%\System32\AudioSrv.Dll,-202
+    Process: N/A (system session has no user process)
+    PID: 0
+    EXE path: N/A (system session has no user process)
+    AppUserModelID: N/A (system session has no user process)
+    State: Inactive
+    Volume: 100.0%
+    Mute: No
+    Session identifier: {0.0.0.00000000}.{99ebf353-2c7d-4d5f-acab-35a3f1789fbe}|#%b{A9EF3FD9-4240-455E-A4D5-F2B3301887B2}
+    Session instance ID: {0.0.0.00000000}.{99ebf353-2c7d-4d5f-acab-35a3f1789fbe}|#%b{A9EF3FD9-4240-455E-A4D5-F2B3301887B2}|3%b#
+    Output device: Динамики (USB Audio Device)
+    Output device ID: {0.0.0.00000000}.{99ebf353-2c7d-4d5f-acab-35a3f1789fbe}
+    API errors: none
+
+[Device 10] NVIDIA Output (NVIDIA High Definition Audio)
+  State: Not present
+  Default endpoint roles: No
+  Device ID: {0.0.0.00000000}.{d559b0ce-446f-4a9a-8cf6-353e80976378}
+  Audio sessions: N/A (GetSessionEnumerator failed (0x88890004))
+  Device/API errors:
+    - IAudioSessionManager2.GetSessionEnumerator: HRESULT 0x88890004
+
+[Device 11] Realtek HD Audio 2nd output (Realtek(R) Audio)
+  State: Unplugged
+  Default endpoint roles: No
+  Device ID: {0.0.0.00000000}.{e2a11604-9474-46f0-9d80-50b8ae615746}
+  Audio sessions: 1 found
+  [Session 1]
+    Application: @%SystemRoot%\System32\AudioSrv.Dll,-202
+    Process: N/A (system session has no user process)
+    PID: 0
+    EXE path: N/A (system session has no user process)
+    AppUserModelID: N/A (system session has no user process)
+    State: Inactive
+    Volume: 100.0%
+    Mute: No
+    Session identifier: {0.0.0.00000000}.{e2a11604-9474-46f0-9d80-50b8ae615746}|#%b{A9EF3FD9-4240-455E-A4D5-F2B3301887B2}
+    Session instance ID: {0.0.0.00000000}.{e2a11604-9474-46f0-9d80-50b8ae615746}|#%b{A9EF3FD9-4240-455E-A4D5-F2B3301887B2}|3%b#
+    Output device: Realtek HD Audio 2nd output (Realtek(R) Audio)
+    Output device ID: {0.0.0.00000000}.{e2a11604-9474-46f0-9d80-50b8ae615746}
+    API errors: none
+
+[Device 12] Цифровой выход (High Definition Audio Device)
+  State: Not present
+  Default endpoint roles: No
+  Device ID: {0.0.0.00000000}.{e80a867b-3c31-4e72-bd6e-0333c51e7a37}
+  Audio sessions: N/A (GetSessionEnumerator failed (0x88890004))
+  Device/API errors:
+    - IAudioSessionManager2.GetSessionEnumerator: HRESULT 0x88890004
+
+[Device 13] NVIDIA Output (NVIDIA High Definition Audio)
+  State: Not present
+  Default endpoint roles: No
+  Device ID: {0.0.0.00000000}.{e8fadda3-8d88-42ac-bcf6-cfb09a017ec5}
+  Audio sessions: N/A (GetSessionEnumerator failed (0x88890004))
+  Device/API errors:
+    - IAudioSessionManager2.GetSessionEnumerator: HRESULT 0x88890004
+
+=== Scan 4 — 2026-11-28T03:05:09+03:00 ===
+Render devices: 13 found
+
+[Device 1] Цифровой выход (High Definition Audio Device)
+  State: Not present
+  Default endpoint roles: No
+  Device ID: {0.0.0.00000000}.{2c1fbd2c-1d5a-48b4-a8a3-2c02ab5833ce}
+  Audio sessions: N/A (GetSessionEnumerator failed (0x88890004))
+  Device/API errors:
+    - IAudioSessionManager2.GetSessionEnumerator: HRESULT 0x88890004
+
+[Device 2] Наушники (High Definition Audio Device)
+  State: Not present
+  Default endpoint roles: No
+  Device ID: {0.0.0.00000000}.{6a962a27-a6fb-4ce9-b3c5-8c38b5d9894e}
+  Audio sessions: N/A (GetSessionEnumerator failed (0x88890004))
+  Device/API errors:
+    - IAudioSessionManager2.GetSessionEnumerator: HRESULT 0x88890004
+
+[Device 3] NVIDIA Output (NVIDIA High Definition Audio)
+  State: Not present
+  Default endpoint roles: No
+  Device ID: {0.0.0.00000000}.{6c2ffa38-7048-4c5f-ad23-e1ca7dd71ece}
+  Audio sessions: N/A (GetSessionEnumerator failed (0x88890004))
+  Device/API errors:
+    - IAudioSessionManager2.GetSessionEnumerator: HRESULT 0x88890004
+
+[Device 4] Динамики (Realtek(R) Audio)
+  State: Unplugged
+  Default endpoint roles: No
+  Device ID: {0.0.0.00000000}.{79862ca5-055c-480b-a1e0-c094aef6f9ae}
+  Audio sessions: 1 found
+  [Session 1]
+    Application: @%SystemRoot%\System32\AudioSrv.Dll,-202
+    Process: N/A (system session has no user process)
+    PID: 0
+    EXE path: N/A (system session has no user process)
+    AppUserModelID: N/A (system session has no user process)
+    State: Inactive
+    Volume: 100.0%
+    Mute: No
+    Session identifier: {0.0.0.00000000}.{79862ca5-055c-480b-a1e0-c094aef6f9ae}|#%b{A9EF3FD9-4240-455E-A4D5-F2B3301887B2}
+    Session instance ID: {0.0.0.00000000}.{79862ca5-055c-480b-a1e0-c094aef6f9ae}|#%b{A9EF3FD9-4240-455E-A4D5-F2B3301887B2}|3%b#
+    Output device: Динамики (Realtek(R) Audio)
+    Output device ID: {0.0.0.00000000}.{79862ca5-055c-480b-a1e0-c094aef6f9ae}
+    API errors: none
+
+[Device 5] Цифровой выход (High Definition Audio Device)
+  State: Not present
+  Default endpoint roles: No
+  Device ID: {0.0.0.00000000}.{7a0e63e0-3014-4784-bd69-fcbc092eae71}
+  Audio sessions: N/A (GetSessionEnumerator failed (0x88890004))
+  Device/API errors:
+    - IAudioSessionManager2.GetSessionEnumerator: HRESULT 0x88890004
+
+[Device 6] DEXP DF27H2 (NVIDIA High Definition Audio)
+  State: Active
+  Default endpoint roles: No
+  Device ID: {0.0.0.00000000}.{8d263ec9-d204-40ea-b90a-416ce7451580}
+  Audio sessions: 1 found
+  [Session 1]
+    Application: @%SystemRoot%\System32\AudioSrv.Dll,-202
+    Process: N/A (system session has no user process)
+    PID: 0
+    EXE path: N/A (system session has no user process)
+    AppUserModelID: N/A (system session has no user process)
+    State: Inactive
+    Volume: 100.0%
+    Mute: No
+    Session identifier: {0.0.0.00000000}.{8d263ec9-d204-40ea-b90a-416ce7451580}|#%b{A9EF3FD9-4240-455E-A4D5-F2B3301887B2}
+    Session instance ID: {0.0.0.00000000}.{8d263ec9-d204-40ea-b90a-416ce7451580}|#%b{A9EF3FD9-4240-455E-A4D5-F2B3301887B2}|3%b#
+    Output device: DEXP DF27H2 (NVIDIA High Definition Audio)
+    Output device ID: {0.0.0.00000000}.{8d263ec9-d204-40ea-b90a-416ce7451580}
+    API errors: none
+
+[Device 7] Динамики (2- USB Audio Device)
+  State: Active
+  Default endpoint roles: Communications
+  Device ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}
+  Audio sessions: 8 found
+  [Session 1]
+    Application: 
+    Process: wallpaper32.exe
+    PID: 3752
+    EXE path: E:\SteamLibrary\steamapps\common\wallpaper_engine\wallpaper32.exe
+    AppUserModelID: N/A (process token has no package AppUserModelID)
+    State: Inactive
+    Volume: 100.0%
+    Mute: No
+    Session identifier: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|#%b{F653D745-6504-4DA0-AF9A-9B8DBC3EC827}
+    Session instance ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|#%b{F653D745-6504-4DA0-AF9A-9B8DBC3EC827}|3%b#
+    Output device: Динамики (2- USB Audio Device)
+    Output device ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}
+    API errors: none
+  [Session 2]
+    Application: 
+    Process: nvcontainer.exe
+    PID: 8288
+    EXE path: C:\Program Files\NVIDIA Corporation\NvContainer\nvcontainer.exe
+    AppUserModelID: N/A (process token has no package AppUserModelID)
+    State: Active
+    Volume: 100.0%
+    Mute: No
+    Session identifier: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|\Device\HarddiskVolume3\Program Files\NVIDIA Corporation\NvContainer\nvcontainer.exe%b{00000000-0000-0000-0000-000000000000}
+    Session instance ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|\Device\HarddiskVolume3\Program Files\NVIDIA Corporation\NvContainer\nvcontainer.exe%b{00000000-0000-0000-0000-000000000000}|3%b8288
+    Output device: Динамики (2- USB Audio Device)
+    Output device ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}
+    API errors: none
+  [Session 3]
+    Application: 
+    Process: chrome.exe
+    PID: 22248
+    EXE path: C:\Program Files\Google\Chrome\Application\chrome.exe
+    AppUserModelID: N/A (process token has no package AppUserModelID)
+    State: Inactive
+    Volume: 2.0%
+    Mute: No
+    Session identifier: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|\Device\HarddiskVolume3\Program Files\Google\Chrome\Application\chrome.exe%b{00000000-0000-0000-0000-000000000000}
+    Session instance ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|\Device\HarddiskVolume3\Program Files\Google\Chrome\Application\chrome.exe%b{00000000-0000-0000-0000-000000000000}|3%b22248
+    Output device: Динамики (2- USB Audio Device)
+    Output device ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}
+    API errors: none
+  [Session 4]
+    Application: 
+    Process: steam.exe
+    PID: 8096
+    EXE path: C:\Program Files (x86)\Steam\steam.exe
+    AppUserModelID: N/A (process token has no package AppUserModelID)
+    State: Inactive
+    Volume: 100.0%
+    Mute: No
+    Session identifier: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|\Device\HarddiskVolume3\Program Files (x86)\Steam\steam.exe%b{00000000-0000-0000-0000-000000000000}
+    Session instance ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|\Device\HarddiskVolume3\Program Files (x86)\Steam\steam.exe%b{00000000-0000-0000-0000-000000000000}|3%b8096
+    Output device: Динамики (2- USB Audio Device)
+    Output device ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}
+    API errors: none
+  [Session 5]
+    Application: 
+    Process: Discord.exe
+    PID: 12796
+    EXE path: C:\Users\fores\AppData\Local\Discord\app-1.0.9270\Discord.exe
+    AppUserModelID: N/A (process token has no package AppUserModelID)
+    State: Active
+    Volume: 100.0%
+    Mute: No
+    Session identifier: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|\Device\HarddiskVolume3\Users\fores\AppData\Local\Discord\app-1.0.9270\Discord.exe%b{00000000-0000-0000-0000-000000000000}
+    Session instance ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|\Device\HarddiskVolume3\Users\fores\AppData\Local\Discord\app-1.0.9270\Discord.exe%b{00000000-0000-0000-0000-000000000000}|3%b12796
+    Output device: Динамики (2- USB Audio Device)
+    Output device ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}
+    API errors: none
+  [Session 6]
+    Application: 
+    Process: Яндекс Музыка.exe
+    PID: 10916
+    EXE path: C:\Users\fores\AppData\Local\Programs\YandexMusicMod\Яндекс Музыка.exe
+    AppUserModelID: N/A (process token has no package AppUserModelID)
+    State: Active
+    Volume: 89.0%
+    Mute: No
+    Session identifier: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|\Device\HarddiskVolume3\Users\fores\AppData\Local\Programs\YandexMusicMod\Яндекс Музыка.exe%b{00000000-0000-0000-0000-000000000000}
+    Session instance ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|\Device\HarddiskVolume3\Users\fores\AppData\Local\Programs\YandexMusicMod\Яндекс Музыка.exe%b{00000000-0000-0000-0000-000000000000}|3%b10916
+    Output device: Динамики (2- USB Audio Device)
+    Output device ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}
+    API errors: none
+  [Session 7]
+    Application: @%SystemRoot%\System32\AudioSrv.Dll,-202
+    Process: N/A (system session has no user process)
+    PID: 0
+    EXE path: N/A (system session has no user process)
+    AppUserModelID: N/A (system session has no user process)
+    State: Inactive
+    Volume: 100.0%
+    Mute: No
+    Session identifier: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|#%b{A9EF3FD9-4240-455E-A4D5-F2B3301887B2}
+    Session instance ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|#%b{A9EF3FD9-4240-455E-A4D5-F2B3301887B2}|3%b#
+    Output device: Динамики (2- USB Audio Device)
+    Output device ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}
+    API errors: none
+  [Session 8]
+    Application: 
+    Process: Morph Island (3).exe
+    PID: 16204
+    EXE path: C:\Users\fores\Downloads\Telegram Desktop\Morph Island (3).exe
+    AppUserModelID: N/A (process token has no package AppUserModelID)
+    State: Active
+    Volume: 100.0%
+    Mute: No
+    Session identifier: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|\Device\HarddiskVolume3\Users\fores\Downloads\Telegram Desktop\Morph Island (3).exe%b{00000000-0000-0000-0000-000000000000}
+    Session instance ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|\Device\HarddiskVolume3\Users\fores\Downloads\Telegram Desktop\Morph Island (3).exe%b{00000000-0000-0000-0000-000000000000}|3%b16204
+    Output device: Динамики (2- USB Audio Device)
+    Output device ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}
+    API errors: none
+
+[Device 8] Динамики (High Definition Audio Device)
+  State: Not present
+  Default endpoint roles: No
+  Device ID: {0.0.0.00000000}.{98a7e859-f0f1-42a1-90f8-fba8f48cdf74}
+  Audio sessions: N/A (GetSessionEnumerator failed (0x88890004))
+  Device/API errors:
+    - IAudioSessionManager2.GetSessionEnumerator: HRESULT 0x88890004
+
+[Device 9] Динамики (USB Audio Device)
+  State: Not present
+  Default endpoint roles: No
+  Device ID: {0.0.0.00000000}.{99ebf353-2c7d-4d5f-acab-35a3f1789fbe}
+  Audio sessions: 1 found
+  [Session 1]
+    Application: @%SystemRoot%\System32\AudioSrv.Dll,-202
+    Process: N/A (system session has no user process)
+    PID: 0
+    EXE path: N/A (system session has no user process)
+    AppUserModelID: N/A (system session has no user process)
+    State: Inactive
+    Volume: 100.0%
+    Mute: No
+    Session identifier: {0.0.0.00000000}.{99ebf353-2c7d-4d5f-acab-35a3f1789fbe}|#%b{A9EF3FD9-4240-455E-A4D5-F2B3301887B2}
+    Session instance ID: {0.0.0.00000000}.{99ebf353-2c7d-4d5f-acab-35a3f1789fbe}|#%b{A9EF3FD9-4240-455E-A4D5-F2B3301887B2}|3%b#
+    Output device: Динамики (USB Audio Device)
+    Output device ID: {0.0.0.00000000}.{99ebf353-2c7d-4d5f-acab-35a3f1789fbe}
+    API errors: none
+
+[Device 10] NVIDIA Output (NVIDIA High Definition Audio)
+  State: Not present
+  Default endpoint roles: No
+  Device ID: {0.0.0.00000000}.{d559b0ce-446f-4a9a-8cf6-353e80976378}
+  Audio sessions: N/A (GetSessionEnumerator failed (0x88890004))
+  Device/API errors:
+    - IAudioSessionManager2.GetSessionEnumerator: HRESULT 0x88890004
+
+[Device 11] Realtek HD Audio 2nd output (Realtek(R) Audio)
+  State: Unplugged
+  Default endpoint roles: No
+  Device ID: {0.0.0.00000000}.{e2a11604-9474-46f0-9d80-50b8ae615746}
+  Audio sessions: 1 found
+  [Session 1]
+    Application: @%SystemRoot%\System32\AudioSrv.Dll,-202
+    Process: N/A (system session has no user process)
+    PID: 0
+    EXE path: N/A (system session has no user process)
+    AppUserModelID: N/A (system session has no user process)
+    State: Inactive
+    Volume: 100.0%
+    Mute: No
+    Session identifier: {0.0.0.00000000}.{e2a11604-9474-46f0-9d80-50b8ae615746}|#%b{A9EF3FD9-4240-455E-A4D5-F2B3301887B2}
+    Session instance ID: {0.0.0.00000000}.{e2a11604-9474-46f0-9d80-50b8ae615746}|#%b{A9EF3FD9-4240-455E-A4D5-F2B3301887B2}|3%b#
+    Output device: Realtek HD Audio 2nd output (Realtek(R) Audio)
+    Output device ID: {0.0.0.00000000}.{e2a11604-9474-46f0-9d80-50b8ae615746}
+    API errors: none
+
+[Device 12] Цифровой выход (High Definition Audio Device)
+  State: Not present
+  Default endpoint roles: No
+  Device ID: {0.0.0.00000000}.{e80a867b-3c31-4e72-bd6e-0333c51e7a37}
+  Audio sessions: N/A (GetSessionEnumerator failed (0x88890004))
+  Device/API errors:
+    - IAudioSessionManager2.GetSessionEnumerator: HRESULT 0x88890004
+
+[Device 13] NVIDIA Output (NVIDIA High Definition Audio)
+  State: Not present
+  Default endpoint roles: No
+  Device ID: {0.0.0.00000000}.{e8fadda3-8d88-42ac-bcf6-cfb09a017ec5}
+  Audio sessions: N/A (GetSessionEnumerator failed (0x88890004))
+  Device/API errors:
+    - IAudioSessionManager2.GetSessionEnumerator: HRESULT 0x88890004
+
+=== Scan 5 — 2026-11-28T03:05:10+03:00 ===
+Render devices: 13 found
+
+[Device 1] Цифровой выход (High Definition Audio Device)
+  State: Not present
+  Default endpoint roles: No
+  Device ID: {0.0.0.00000000}.{2c1fbd2c-1d5a-48b4-a8a3-2c02ab5833ce}
+  Audio sessions: N/A (GetSessionEnumerator failed (0x88890004))
+  Device/API errors:
+    - IAudioSessionManager2.GetSessionEnumerator: HRESULT 0x88890004
+
+[Device 2] Наушники (High Definition Audio Device)
+  State: Not present
+  Default endpoint roles: No
+  Device ID: {0.0.0.00000000}.{6a962a27-a6fb-4ce9-b3c5-8c38b5d9894e}
+  Audio sessions: N/A (GetSessionEnumerator failed (0x88890004))
+  Device/API errors:
+    - IAudioSessionManager2.GetSessionEnumerator: HRESULT 0x88890004
+
+[Device 3] NVIDIA Output (NVIDIA High Definition Audio)
+  State: Not present
+  Default endpoint roles: No
+  Device ID: {0.0.0.00000000}.{6c2ffa38-7048-4c5f-ad23-e1ca7dd71ece}
+  Audio sessions: N/A (GetSessionEnumerator failed (0x88890004))
+  Device/API errors:
+    - IAudioSessionManager2.GetSessionEnumerator: HRESULT 0x88890004
+
+[Device 4] Динамики (Realtek(R) Audio)
+  State: Unplugged
+  Default endpoint roles: No
+  Device ID: {0.0.0.00000000}.{79862ca5-055c-480b-a1e0-c094aef6f9ae}
+  Audio sessions: 1 found
+  [Session 1]
+    Application: @%SystemRoot%\System32\AudioSrv.Dll,-202
+    Process: N/A (system session has no user process)
+    PID: 0
+    EXE path: N/A (system session has no user process)
+    AppUserModelID: N/A (system session has no user process)
+    State: Inactive
+    Volume: 100.0%
+    Mute: No
+    Session identifier: {0.0.0.00000000}.{79862ca5-055c-480b-a1e0-c094aef6f9ae}|#%b{A9EF3FD9-4240-455E-A4D5-F2B3301887B2}
+    Session instance ID: {0.0.0.00000000}.{79862ca5-055c-480b-a1e0-c094aef6f9ae}|#%b{A9EF3FD9-4240-455E-A4D5-F2B3301887B2}|3%b#
+    Output device: Динамики (Realtek(R) Audio)
+    Output device ID: {0.0.0.00000000}.{79862ca5-055c-480b-a1e0-c094aef6f9ae}
+    API errors: none
+
+[Device 5] Цифровой выход (High Definition Audio Device)
+  State: Not present
+  Default endpoint roles: No
+  Device ID: {0.0.0.00000000}.{7a0e63e0-3014-4784-bd69-fcbc092eae71}
+  Audio sessions: N/A (GetSessionEnumerator failed (0x88890004))
+  Device/API errors:
+    - IAudioSessionManager2.GetSessionEnumerator: HRESULT 0x88890004
+
+[Device 6] DEXP DF27H2 (NVIDIA High Definition Audio)
+  State: Active
+  Default endpoint roles: No
+  Device ID: {0.0.0.00000000}.{8d263ec9-d204-40ea-b90a-416ce7451580}
+  Audio sessions: 1 found
+  [Session 1]
+    Application: @%SystemRoot%\System32\AudioSrv.Dll,-202
+    Process: N/A (system session has no user process)
+    PID: 0
+    EXE path: N/A (system session has no user process)
+    AppUserModelID: N/A (system session has no user process)
+    State: Inactive
+    Volume: 100.0%
+    Mute: No
+    Session identifier: {0.0.0.00000000}.{8d263ec9-d204-40ea-b90a-416ce7451580}|#%b{A9EF3FD9-4240-455E-A4D5-F2B3301887B2}
+    Session instance ID: {0.0.0.00000000}.{8d263ec9-d204-40ea-b90a-416ce7451580}|#%b{A9EF3FD9-4240-455E-A4D5-F2B3301887B2}|3%b#
+    Output device: DEXP DF27H2 (NVIDIA High Definition Audio)
+    Output device ID: {0.0.0.00000000}.{8d263ec9-d204-40ea-b90a-416ce7451580}
+    API errors: none
+
+[Device 7] Динамики (2- USB Audio Device)
+  State: Active
+  Default endpoint roles: Communications
+  Device ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}
+  Audio sessions: 8 found
+  [Session 1]
+    Application: 
+    Process: wallpaper32.exe
+    PID: 3752
+    EXE path: E:\SteamLibrary\steamapps\common\wallpaper_engine\wallpaper32.exe
+    AppUserModelID: N/A (process token has no package AppUserModelID)
+    State: Inactive
+    Volume: 100.0%
+    Mute: No
+    Session identifier: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|#%b{F653D745-6504-4DA0-AF9A-9B8DBC3EC827}
+    Session instance ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|#%b{F653D745-6504-4DA0-AF9A-9B8DBC3EC827}|3%b#
+    Output device: Динамики (2- USB Audio Device)
+    Output device ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}
+    API errors: none
+  [Session 2]
+    Application: 
+    Process: nvcontainer.exe
+    PID: 8288
+    EXE path: C:\Program Files\NVIDIA Corporation\NvContainer\nvcontainer.exe
+    AppUserModelID: N/A (process token has no package AppUserModelID)
+    State: Active
+    Volume: 100.0%
+    Mute: No
+    Session identifier: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|\Device\HarddiskVolume3\Program Files\NVIDIA Corporation\NvContainer\nvcontainer.exe%b{00000000-0000-0000-0000-000000000000}
+    Session instance ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|\Device\HarddiskVolume3\Program Files\NVIDIA Corporation\NvContainer\nvcontainer.exe%b{00000000-0000-0000-0000-000000000000}|3%b8288
+    Output device: Динамики (2- USB Audio Device)
+    Output device ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}
+    API errors: none
+  [Session 3]
+    Application: 
+    Process: chrome.exe
+    PID: 22248
+    EXE path: C:\Program Files\Google\Chrome\Application\chrome.exe
+    AppUserModelID: N/A (process token has no package AppUserModelID)
+    State: Inactive
+    Volume: 2.0%
+    Mute: No
+    Session identifier: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|\Device\HarddiskVolume3\Program Files\Google\Chrome\Application\chrome.exe%b{00000000-0000-0000-0000-000000000000}
+    Session instance ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|\Device\HarddiskVolume3\Program Files\Google\Chrome\Application\chrome.exe%b{00000000-0000-0000-0000-000000000000}|3%b22248
+    Output device: Динамики (2- USB Audio Device)
+    Output device ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}
+    API errors: none
+  [Session 4]
+    Application: 
+    Process: steam.exe
+    PID: 8096
+    EXE path: C:\Program Files (x86)\Steam\steam.exe
+    AppUserModelID: N/A (process token has no package AppUserModelID)
+    State: Inactive
+    Volume: 100.0%
+    Mute: No
+    Session identifier: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|\Device\HarddiskVolume3\Program Files (x86)\Steam\steam.exe%b{00000000-0000-0000-0000-000000000000}
+    Session instance ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|\Device\HarddiskVolume3\Program Files (x86)\Steam\steam.exe%b{00000000-0000-0000-0000-000000000000}|3%b8096
+    Output device: Динамики (2- USB Audio Device)
+    Output device ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}
+    API errors: none
+  [Session 5]
+    Application: 
+    Process: Discord.exe
+    PID: 12796
+    EXE path: C:\Users\fores\AppData\Local\Discord\app-1.0.9270\Discord.exe
+    AppUserModelID: N/A (process token has no package AppUserModelID)
+    State: Active
+    Volume: 100.0%
+    Mute: No
+    Session identifier: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|\Device\HarddiskVolume3\Users\fores\AppData\Local\Discord\app-1.0.9270\Discord.exe%b{00000000-0000-0000-0000-000000000000}
+    Session instance ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|\Device\HarddiskVolume3\Users\fores\AppData\Local\Discord\app-1.0.9270\Discord.exe%b{00000000-0000-0000-0000-000000000000}|3%b12796
+    Output device: Динамики (2- USB Audio Device)
+    Output device ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}
+    API errors: none
+  [Session 6]
+    Application: 
+    Process: Яндекс Музыка.exe
+    PID: 10916
+    EXE path: C:\Users\fores\AppData\Local\Programs\YandexMusicMod\Яндекс Музыка.exe
+    AppUserModelID: N/A (process token has no package AppUserModelID)
+    State: Active
+    Volume: 86.0%
+    Mute: No
+    Session identifier: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|\Device\HarddiskVolume3\Users\fores\AppData\Local\Programs\YandexMusicMod\Яндекс Музыка.exe%b{00000000-0000-0000-0000-000000000000}
+    Session instance ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|\Device\HarddiskVolume3\Users\fores\AppData\Local\Programs\YandexMusicMod\Яндекс Музыка.exe%b{00000000-0000-0000-0000-000000000000}|3%b10916
+    Output device: Динамики (2- USB Audio Device)
+    Output device ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}
+    API errors: none
+  [Session 7]
+    Application: @%SystemRoot%\System32\AudioSrv.Dll,-202
+    Process: N/A (system session has no user process)
+    PID: 0
+    EXE path: N/A (system session has no user process)
+    AppUserModelID: N/A (system session has no user process)
+    State: Inactive
+    Volume: 100.0%
+    Mute: No
+    Session identifier: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|#%b{A9EF3FD9-4240-455E-A4D5-F2B3301887B2}
+    Session instance ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|#%b{A9EF3FD9-4240-455E-A4D5-F2B3301887B2}|3%b#
+    Output device: Динамики (2- USB Audio Device)
+    Output device ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}
+    API errors: none
+  [Session 8]
+    Application: 
+    Process: Morph Island (3).exe
+    PID: 16204
+    EXE path: C:\Users\fores\Downloads\Telegram Desktop\Morph Island (3).exe
+    AppUserModelID: N/A (process token has no package AppUserModelID)
+    State: Active
+    Volume: 100.0%
+    Mute: No
+    Session identifier: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|\Device\HarddiskVolume3\Users\fores\Downloads\Telegram Desktop\Morph Island (3).exe%b{00000000-0000-0000-0000-000000000000}
+    Session instance ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}|\Device\HarddiskVolume3\Users\fores\Downloads\Telegram Desktop\Morph Island (3).exe%b{00000000-0000-0000-0000-000000000000}|3%b16204
+    Output device: Динамики (2- USB Audio Device)
+    Output device ID: {0.0.0.00000000}.{8e60ad50-d3ae-43f0-8767-0ef394e6b59b}
+    API errors: none
+
+[Device 8] Динамики (High Definition Audio Device)
+  State: Not present
+  Default endpoint roles: No
+  Device ID: {0.0.0.00000000}.{98a7e859-f0f1-42a1-90f8-fba8f48cdf74}
+  Audio sessions: N/A (GetSessionEnumerator failed (0x88890004))
+  Device/API errors:
+    - IAudioSessionManager2.GetSessionEnumerator: HRESULT 0x88890004
+
+[Device 9] Динамики (USB Audio Device)
+  State: Not present
+  Default endpoint roles: No
+  Device ID: {0.0.0.00000000}.{99ebf353-2c7d-4d5f-acab-35a3f1789fbe}
+  Audio sessions: 1 found
+  [Session 1]
+    Application: @%SystemRoot%\System32\AudioSrv.Dll,-202
+    Process: N/A (system session has no user process)
+    PID: 0
+    EXE path: N/A (system session has no user process)
+    AppUserModelID: N/A (system session has no user process)
+    State: Inactive
+    Volume: 100.0%
+    Mute: No
+    Session identifier: {0.0.0.00000000}.{99ebf353-2c7d-4d5f-acab-35a3f1789fbe}|#%b{A9EF3FD9-4240-455E-A4D5-F2B3301887B2}
+    Session instance ID: {0.0.0.00000000}.{99ebf353-2c7d-4d5f-acab-35a3f1789fbe}|#%b{A9EF3FD9-4240-455E-A4D5-F2B3301887B2}|3%b#
+    Output device: Динамики (USB Audio Device)
+    Output device ID: {0.0.0.00000000}.{99ebf353-2c7d-4d5f-acab-35a3f1789fbe}
+    API errors: none
+
+[Device 10] NVIDIA Output (NVIDIA High Definition Audio)
+  State: Not present
+  Default endpoint roles: No
+  Device ID: {0.0.0.00000000}.{d559b0ce-446f-4a9a-8cf6-353e80976378}
+  Audio sessions: N/A (GetSessionEnumerator failed (0x88890004))
+  Device/API errors:
+    - IAudioSessionManager2.GetSessionEnumerator: HRESULT 0x88890004
+
+[Device 11] Realtek HD Audio 2nd output (Realtek(R) Audio)
+  State: Unplugged
+  Default endpoint roles: No
+  Device ID: {0.0.0.00000000}.{e2a11604-9474-46f0-9d80-50b8ae615746}
+  Audio sessions: 1 found
+  [Session 1]
+    Application: @%SystemRoot%\System32\AudioSrv.Dll,-202
+    Process: N/A (system session has no user process)
+    PID: 0
+    EXE path: N/A (system session has no user process)
+    AppUserModelID: N/A (system session has no user process)
+    State: Inactive
+    Volume: 100.0%
+    Mute: No
+    Session identifier: {0.0.0.00000000}.{e2a11604-9474-46f0-9d80-50b8ae615746}|#%b{A9EF3FD9-4240-455E-A4D5-F2B3301887B2}
+    Session instance ID: {0.0.0.00000000}.{e2a11604-9474-46f0-9d80-50b8ae615746}|#%b{A9EF3FD9-4240-455E-A4D5-F2B3301887B2}|3%b#
+    Output device: Realtek HD Audio 2nd output (Realtek(R) Audio)
+    Output device ID: {0.0.0.00000000}.{e2a11604-9474-46f0-9d80-50b8ae615746}
+    API errors: none
+
+[Device 12] Цифровой выход (High Definition Audio Device)
+  State: Not present
+  Default endpoint roles: No
+  Device ID: {0.0.0.00000000}.{e80a867b-3c31-4e72-bd6e-0333c51e7a37}
+  Audio sessions: N/A (GetSessionEnumerator failed (0x88890004))
+  Device/API errors:
+    - IAudioSessionManager2.GetSessionEnumerator: HRESULT 0x88890004
+
+[Device 13] NVIDIA Output (NVIDIA High Definition Audio)
+  State: Not present
+  Default endpoint roles: No
+  Device ID: {0.0.0.00000000}.{e8fadda3-8d88-42ac-bcf6-cfb09a017ec5}
+  Audio sessions: N/A (GetSessionEnumerator failed (0x88890004))
+  Device/API errors:
+    - IAudioSessionManager2.GetSessionEnumerator: HRESULT 0x88890004
